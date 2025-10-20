@@ -1,0 +1,22 @@
+[
+  {
+    "id": "lampu1",
+    "name": "Lampu Ruang Tamu",
+    "image": "images/lampu1.png"
+  },
+  {
+    "id": "lampu2",
+    "name": "Lampu Kamar",
+    "image": "images/lampu2.png"
+  },
+  {
+    "id": "stopkontak1",
+    "name": "Stopkontak Dapur",
+    "image": "images/stopkontak1.jpeg"
+  },
+  {
+    "id": "stopkontak2",
+    "name": "Stopkontak Meja",
+    "image": "images/stopkontak2.jpeg"
+  }
+]
